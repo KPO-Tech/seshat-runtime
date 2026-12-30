@@ -103,7 +103,7 @@ jobs:
         run: go vet ./... ./tui/...
 
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v6
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v1.64.8
           install-mode: goinstall
@@ -111,7 +111,7 @@ jobs:
 
       # The terminal interface is a module of its own (tui/): golangci-lint lints one module at a time.
       - name: golangci-lint (tui)
-        uses: golangci/golangci-lint-action@v6
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v1.64.8
           install-mode: goinstall
